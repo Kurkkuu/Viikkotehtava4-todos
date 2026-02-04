@@ -18,7 +18,7 @@ export const TaskList: React.FC<TaskListProps> = ({ tasks, onToggleTask }) => {
   if (tasks.length === 0) {
     return (
       <View style={styles.emptyContainer}>
-        <Text style={styles.emptyText}>No tasks yet. Add one above!</Text>
+        <Text style={styles.emptyText}>No tasks yet</Text>
       </View>
     );
   }
